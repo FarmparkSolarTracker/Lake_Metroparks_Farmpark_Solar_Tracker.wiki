@@ -22,5 +22,3 @@ Dr. Greg Lee: leegs@case.edu
 W. Nourse:  wrn13@case.edu  
 D. G. Parikh:  dgp34@case.edu  
 P. Van Rooy:  pjv7@case.edu
-
-![Farmpark Solar Tracker](https://github.com/FarmparkSolarTracker/Lake_Metroparks_Farmpark_Solar_Tracker/blob/master/Pictures/solar%20panel.jpg)
