@@ -1,4 +1,5 @@
-Welcome to the Lake_Metroparks_Farmpark_Solar_Tracker wiki! This is the wiki for the Lake MetroParks Farmpark located at 8800 Euclid Chardon Rd. (Rt.6)  
+Welcome to the Lake_Metroparks_Farmpark_Solar_Tracker wiki! This is the wiki for the Lake MetroParks Farmpark located at:  
+8800 Euclid Chardon Rd. (Rt.6)  
 Kirtland, Ohio 44094  
 
 If you are unfamiliar with GitHub, please start [here](https://github.com/FarmparkSolarTracker/Lake_Metroparks_Farmpark_Solar_Tracker/wiki/About-GitHub)
