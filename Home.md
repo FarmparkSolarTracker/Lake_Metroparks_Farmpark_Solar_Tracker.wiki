@@ -3,6 +3,8 @@ Kirtland, Ohio 44094
 
 If you are unfamiliar with GitHub, please start [here](https://github.com/FarmparkSolarTracker/Lake_Metroparks_Farmpark_Solar_Tracker/wiki/About-GitHub)
 
+![Farmpark Solar Tracker](https://github.com/FarmparkSolarTracker/Lake_Metroparks_Farmpark_Solar_Tracker/blob/master/Pictures/solar%20panel.jpg)
+
 ## About the Project
 This project's purpose was to redesign the low level control of the solar panel. The water fountain portion of the exhibit was not redesigned. This project was completed by Case Western Reserve University (CWRU) Electrical Engineering students as a part of their fall 2017 senior project. More information about each part of the project can be found here:  
 [PCB](https://github.com/FarmparkSolarTracker/Lake_Metroparks_Farmpark_Solar_Tracker/wiki/PCB)  
