@@ -5,10 +5,10 @@ If you are unfamiliar with GitHub, please start [here](https://github.com/Farmpa
 
 ## About the Project
 This project's purpose was to redesign the low level control of the solar panel. The water fountain portion of the exhibit was not redesigned. This project was completed by Case Western Reserve University (CWRU) Electrical Engineering students as a part of their fall 2017 senior project. More information about each part of the project can be found here:  
-[PCB]()  
-[Schematic]()  
-[Software]()  
-[Miscellaneous]()  
+[PCB](https://github.com/FarmparkSolarTracker/Lake_Metroparks_Farmpark_Solar_Tracker/wiki/PCB)  
+[Schematic](https://github.com/FarmparkSolarTracker/Lake_Metroparks_Farmpark_Solar_Tracker/wiki/Schematic)  
+[Software](https://github.com/FarmparkSolarTracker/Lake_Metroparks_Farmpark_Solar_Tracker/wiki/Software)  
+[Miscellaneous](https://github.com/FarmparkSolarTracker/Lake_Metroparks_Farmpark_Solar_Tracker/wiki/Miscellaneous)  
 
 ## People and Contact information:
 The advisor for this project was Dr. Greg Lee of the Computer Science and Electrical Engineering department at CWRU. 
