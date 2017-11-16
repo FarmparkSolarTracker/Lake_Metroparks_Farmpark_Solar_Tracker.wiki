@@ -17,7 +17,7 @@ This project's purpose was to redesign the low level control of the solar panel.
 
 ## People and Contact information:
 The advisor for this project was Dr. Greg Lee of the Computer Science and Electrical Engineering department at CWRU.  
-The three project members on the team were:  
+The project members on the team were:  
 Dr. Greg Lee: leegs@case.edu  
 W. Nourse:  wrn13@case.edu  
 D. G. Parikh:  dgp34@case.edu  
