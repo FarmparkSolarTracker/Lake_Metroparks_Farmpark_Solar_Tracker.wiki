@@ -1,1 +1,1 @@
-Information about the PCB
+The PCB is a two layer PCB. 
