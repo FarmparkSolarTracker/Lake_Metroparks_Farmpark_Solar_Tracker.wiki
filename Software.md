@@ -1,5 +1,5 @@
 ### About software
-This system is based on a Arduino Uno. 
+ 
 
 ### Libraries
 
