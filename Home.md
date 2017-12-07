@@ -13,7 +13,8 @@ This project's purpose was to redesign the low level control of the solar panel.
 [PCB](https://github.com/FarmparkSolarTracker/Lake_Metroparks_Farmpark_Solar_Tracker/wiki/PCB)  
 [Schematic](https://github.com/FarmparkSolarTracker/Lake_Metroparks_Farmpark_Solar_Tracker/wiki/Schematic)  
 [Software](https://github.com/FarmparkSolarTracker/Lake_Metroparks_Farmpark_Solar_Tracker/wiki/Software)  
-[Miscellaneous](https://github.com/FarmparkSolarTracker/Lake_Metroparks_Farmpark_Solar_Tracker/wiki/Miscellaneous)  
+[Enclosure](https://github.com/FarmparkSolarTracker/Lake_Metroparks_Farmpark_Solar_Tracker/wiki/Enclosure
+)  
 
 ## People and Contact information:
 The advisor for this project was Dr. Greg Lee of the Computer Science and Electrical Engineering department at CWRU.  
