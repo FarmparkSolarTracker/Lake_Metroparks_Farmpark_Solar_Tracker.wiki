@@ -4,7 +4,7 @@ The software for this project is written using the Arduino IDE, which can be fou
 
 This code is responsible for controlling the position of the solar panel, based on either the position of the sun or a joystick override.
 
-To control the system over Modbus, the default Slave ID of the device is 212 (can be a value between 1 and 247). Additionally, the following registers are available to access:
+To control the system over Modbus, the default Slave ID of the device is 212 (can be a value between 1 and 247). Additionally, the following registers are available to access:  
 SENSOR_AZ_IREG: Located at address 1001, this read-only register contains the current data about the azimuth orientation.  
 SENSOR_EL_IREG: Located at address 1111, this read-only register contains the current data about the elevation of the panel.  
 OVERRIDE_HREG: Located at address 111, this register is used to command an override direction to the panel (i.e. from a joystick). A value of 00000001 corresponds to moving east, 00000010 to west, 00000100 to up, and 00001000 to down.  
