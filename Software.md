@@ -1,3 +1,7 @@
+The software folder can be found [here](https://github.com/FarmparkSolarTracker/Lake_Metroparks_Farmpark_Solar_Tracker/tree/master/Software/solar_tracker). 
+
+The Arduino file can be found [here]. 
+
 ### About Software
 
 The software for this project is written using the Arduino IDE, which can be found [here](https://www.arduino.cc/en/Main/Software).
