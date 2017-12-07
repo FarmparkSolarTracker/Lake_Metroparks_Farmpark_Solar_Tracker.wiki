@@ -3,5 +3,6 @@
 
 ### Libraries
 
-You will need the following libraries for Arduino:
+You will need the following libraries for Ardu
+ino:
 
