@@ -9,7 +9,7 @@ To control the system over Modbus, the default Slave ID of the device is 212 (ca
  
 * SENSOR_AZ_IREG: Located at address 1001, this read-only register contains the current data about the azimuth orientation.   
 * SENSOR_EL_IREG: Located at address 1111, this read-only register contains the current data about the elevation of the panel.  
-* OVERRIDE_HREG: Located at address 111, this register is used to command an override direction to the panel (i.e. from a joystick). A value of 00000001 corresponds to moving east, 00000010 to west, 00000100 to up, and 00001000 to down.  
+* OVERRIDE_HREG: Located at address 111, this register is used to command an override direction to the panel (i.e. from a joystick). A value of 00000000 corresponds to no movement, 00000001 corresponds to moving east, 00000010 to west, 00000100 to up, and 00001000 to down.  
 
 
 ### Libraries
