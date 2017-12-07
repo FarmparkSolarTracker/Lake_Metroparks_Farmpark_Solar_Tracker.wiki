@@ -16,4 +16,4 @@ To control the system over Modbus, the default Slave ID of the device is 212 (ca
 
 You will need the following libraries for Arduino:  
 [This](https://github.com/wnourse05/Modbus-Slave) library is used so that the Arduino is able to communicate with the host kiosk.  
-[This](https://github.com/adafruit/Adafruit-PWM-Servo-Driver-Library) library handles the communication between the Arduino and the I<sup>2</sup>C PWM Expander.  
+[This](https://github.com/adafruit/Adafruit-PWM-Servo-Driver-Library) library handles the communication between the Arduino and the I<sup>2</sup>C Pulse Width Modulation (PWM) Expander.  
