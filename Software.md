@@ -1,6 +1,6 @@
 ### About software
 
-The software for this project is written using the Arduino IDE, which can be found here https://www.arduino.cc/en/Main/Software  .
+The software for this project is written using the Arduino IDE, which can be found [here](https://www.arduino.cc/en/Main/Software).
 
 This code is responsible for controlling the position of the solar panel, based on either the position of the sun or a joystick override.
 
@@ -13,5 +13,5 @@ OVERRIDE_HREG: Located at address 111, this register is used to command an overr
 ### Libraries
 
 You will need the following libraries for Arduino:
-https://github.com/wnourse05/Modbus-Slave     This library is used so that the Arduino is able to communicate with the host kiosk.
-https://github.com/adafruit/Adafruit-PWM-Servo-Driver-Library      This library handles the communication between the Arduino and the I(2)C PWM Expander.
+[This](https://github.com/wnourse05/Modbus-Slave) library is used so that the Arduino is able to communicate with the host kiosk.
+[This(https://github.com/adafruit/Adafruit-PWM-Servo-Driver-Library)library handles the communication between the Arduino and the I(2)C PWM Expander.
