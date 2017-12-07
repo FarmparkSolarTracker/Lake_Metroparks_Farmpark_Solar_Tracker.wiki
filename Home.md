@@ -19,6 +19,6 @@ This project's purpose is to redesign the low-level control of the solar panel. 
 ## People and Contact information:
 The adviser for this project is Dr. Gregory Lee (leegs@case.edu) of the Electrical Engineering and Computer Science department at CWRU.  
 The senior project members are:  
-W. Nourse,   wrn13@case.edu :     B.S.E. Electrical Engineering  
-D. G. Parikh, dgp34@case.edu :   B.S.E. Electrical Engineering & B.S.E. Mechanical Engineering  
-P. Van Rooy, pjv7@case.edu  :      B.S.E. Electrical Engineering   
+W. Nourse,   wrn13@case.edu :     B.S.E. Electrical Engineering, '18  
+D. G. Parikh, dgp34@case.edu :   B.S.E. Electrical Engineering & B.S.E. Mechanical Engineering, '18  
+P. Van Rooy, pjv7@case.edu  :      B.S.E. Electrical Engineering, '18   
