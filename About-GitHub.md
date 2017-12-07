@@ -3,7 +3,7 @@ GitHub is a version control and collaboration tool. With GitHub, each project ha
 
 If you should need to return to the wiki, it can be accessed by clicking wiki tab (the one with the book icon) located near the top of the page. 
 
-## A Couple Essential Notes
+## A Couple of Essential Notes
 
 ### View files
 To view the various files, click [here](https://github.com/FarmparkSolarTracker/Lake_Metroparks_Farmpark_Solar_Tracker) or at the code tab near the top of the page.  
