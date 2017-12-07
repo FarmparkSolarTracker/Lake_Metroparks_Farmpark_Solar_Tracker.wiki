@@ -1,4 +1,4 @@
-The schematic can be found [here].(https://github.com/FarmparkSolarTracker/Lake_Metroparks_Farmpark_Solar_Tracker/blob/master/KiCad/schematic.pdf) 
+The schematic can be found [here(https://github.com/FarmparkSolarTracker/Lake_Metroparks_Farmpark_Solar_Tracker/blob/master/KiCad/schematic.pdf). 
 
 ## Sections
 Processing: There is an Arudino Nano that is used for control.  
