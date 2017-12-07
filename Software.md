@@ -1,4 +1,4 @@
-### About software
+### About Software
 
 The software for this project is written using the Arduino IDE, which can be found [here](https://www.arduino.cc/en/Main/Software).
 
